@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SmartFactoryUi
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.8.
@@ -57,3 +58,7 @@ Angular CLI does not come with an end-to-end testing framework by default. You c
 ## Additional Resources
 
 For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+=======
+# Factory-monitoring
+Monitoring the services in Factory using the application .
+>>>>>>> 781b806e4e12956fbc04132cbcb4b7bb4f7b10a4
